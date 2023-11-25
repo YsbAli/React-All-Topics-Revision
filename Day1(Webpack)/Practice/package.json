@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "webpack",
-    "build:w": "webpack --watch"
+    "build": "node init && webpack",
+    "build:w": "node init && webpack --watch"
   },
   "author": "",
   "license": "ISC",
